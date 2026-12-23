@@ -1,5 +1,7 @@
 # Pixeltable Developer MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-pixeltable-mcp-server-pixeltable-developer-bdd06e53/badge.svg)](https://www.tensorblock.co/mcp/servers/github-pixeltable-mcp-server-pixeltable-developer-bdd06e53)
+
 <!-- mcp-name: io.github.pixeltable/mcp-server-pixeltable-developer -->
 
 [![PyPI](https://img.shields.io/pypi/v/mcp-server-pixeltable-developer)](https://pypi.org/project/mcp-server-pixeltable-developer/)
